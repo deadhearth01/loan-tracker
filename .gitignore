@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment & secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+VERCEL_ENV.txt
+DEMO_CREDENTIALS.md
+
+# IDE
+.vscode/
+.idea/
+
+# Capacitor / Android / iOS
+android/
+ios/
+.capacitor/
+
+# Vercel
+.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Supabase
+.branches
+.temp
+
+# Local dev scratch & legacy prototype (not part of the app)
+scratch/
+fin_app-main/
+test_*.jpg
+*.original.md
